@@ -1,0 +1,1 @@
+Build entry 2 for make.fun bounty Works on My Machine (u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8): main.py writes one funny excuse line to entry.txt in $MAKEFUN_OUTPUT_DIR, plus README with live make.fun badges, LICENSE MIT, and prompt.txt.
